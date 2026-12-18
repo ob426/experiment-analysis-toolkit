@@ -1,0 +1,136 @@
+{
+  "baseline": 0.08,
+  "alpha": 0.05,
+  "seed": 7,
+  "simulation_reps_per_point": 4000,
+  "effects": [
+    {
+      "absolute_effect": 0.005,
+      "p_b": 0.085,
+      "n_per_arm_for_80pct_power": 47528,
+      "simulated_vs_analytical": [
+        {
+          "n_per_arm": 1000,
+          "simulated": 0.0645,
+          "analytical": 0.0691
+        },
+        {
+          "n_per_arm": 3000,
+          "simulated": 0.1113,
+          "analytical": 0.1084
+        },
+        {
+          "n_per_arm": 5000,
+          "simulated": 0.1487,
+          "analytical": 0.1486
+        },
+        {
+          "n_per_arm": 8000,
+          "simulated": 0.206,
+          "analytical": 0.2097
+        },
+        {
+          "n_per_arm": 12000,
+          "simulated": 0.2983,
+          "analytical": 0.2908
+        }
+      ]
+    },
+    {
+      "absolute_effect": 0.01,
+      "p_b": 0.09,
+      "n_per_arm_for_80pct_power": 12208,
+      "simulated_vs_analytical": [
+        {
+          "n_per_arm": 1000,
+          "simulated": 0.1212,
+          "analytical": 0.1262
+        },
+        {
+          "n_per_arm": 3000,
+          "simulated": 0.2888,
+          "analytical": 0.2843
+        },
+        {
+          "n_per_arm": 5000,
+          "simulated": 0.4268,
+          "analytical": 0.4337
+        },
+        {
+          "n_per_arm": 8000,
+          "simulated": 0.625,
+          "analytical": 0.6209
+        },
+        {
+          "n_per_arm": 12000,
+          "simulated": 0.798,
+          "analytical": 0.7932
+        }
+      ]
+    },
+    {
+      "absolute_effect": 0.015,
+      "p_b": 0.095,
+      "n_per_arm_for_80pct_power": 5570,
+      "simulated_vs_analytical": [
+        {
+          "n_per_arm": 1000,
+          "simulated": 0.227,
+          "analytical": 0.2205
+        },
+        {
+          "n_per_arm": 3000,
+          "simulated": 0.5515,
+          "analytical": 0.5383
+        },
+        {
+          "n_per_arm": 5000,
+          "simulated": 0.7532,
+          "analytical": 0.7563
+        },
+        {
+          "n_per_arm": 8000,
+          "simulated": 0.924,
+          "analytical": 0.9189
+        },
+        {
+          "n_per_arm": 12000,
+          "simulated": 0.9848,
+          "analytical": 0.9843
+        }
+      ]
+    },
+    {
+      "absolute_effect": 0.02,
+      "p_b": 0.1,
+      "n_per_arm_for_80pct_power": 3213,
+      "simulated_vs_analytical": [
+        {
+          "n_per_arm": 1000,
+          "simulated": 0.3515,
+          "analytical": 0.3457
+        },
+        {
+          "n_per_arm": 3000,
+          "simulated": 0.7768,
+          "analytical": 0.7725
+        },
+        {
+          "n_per_arm": 5000,
+          "simulated": 0.9387,
+          "analytical": 0.9376
+        },
+        {
+          "n_per_arm": 8000,
+          "simulated": 0.9912,
+          "analytical": 0.9931
+        },
+        {
+          "n_per_arm": 12000,
+          "simulated": 0.9998,
+          "analytical": 0.9997
+        }
+      ]
+    }
+  ]
+}

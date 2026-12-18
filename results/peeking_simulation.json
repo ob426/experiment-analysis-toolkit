@@ -1,0 +1,50 @@
+{
+  "description": "A/A simulation of repeated significance testing (peeking).",
+  "seed": 20261218,
+  "n_experiments": 20000,
+  "users_per_arm_at_end": 10000,
+  "true_conversion_rate": 0.1,
+  "alpha": 0.05,
+  "results": [
+    {
+      "looks": 1,
+      "naive_fpr": 0.05125,
+      "bonferroni_fpr": 0.05125
+    },
+    {
+      "looks": 2,
+      "naive_fpr": 0.08475,
+      "bonferroni_fpr": 0.04195
+    },
+    {
+      "looks": 4,
+      "naive_fpr": 0.12655,
+      "bonferroni_fpr": 0.0364
+    },
+    {
+      "looks": 5,
+      "naive_fpr": 0.1432,
+      "bonferroni_fpr": 0.033
+    },
+    {
+      "looks": 10,
+      "naive_fpr": 0.1918,
+      "bonferroni_fpr": 0.0248
+    },
+    {
+      "looks": 20,
+      "naive_fpr": 0.2461,
+      "bonferroni_fpr": 0.01985
+    },
+    {
+      "looks": 50,
+      "naive_fpr": 0.3199,
+      "bonferroni_fpr": 0.01215
+    },
+    {
+      "looks": 100,
+      "naive_fpr": 0.37455,
+      "bonferroni_fpr": 0.00855
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "note": "All data is simulated (seed 2026). The business is fictional.",
+  "seed": 2026,
+  "design": {
+    "baseline": 0.08,
+    "target": 0.095,
+    "alpha": 0.05,
+    "power": 0.8,
+    "planned_users_per_arm": 5570,
+    "guardrail_margin_pp": 1.0
+  },
+  "true_simulation_parameters": {
+    "A": {
+      "conversion": 0.08,
+      "support": 0.03,
+      "value_mu": 4.1
+    },
+    "B": {
+      "conversion": 0.093,
+      "support": 0.032,
+      "value_mu": 4.1
+    }
+  },
+  "counts": {
+    "A": {
+      "visitors": 5728,
+      "sign_ups": 438,
+      "support_contacts": 151
+    },
+    "B": {
+      "visitors": 5812,
+      "sign_ups": 561,
+      "support_contacts": 209
+    }
+  },
+  "srm": {
+    "chi2": 0.6114384748700173,
+    "p_value": 0.43424671247353563,
+    "mismatch": false
+  },
+  "primary_conversion": {
+    "rate_a": 0.07646648044692737,
+    "rate_b": 0.0965244322092223,
+    "absolute_diff": 0.020057951762294926,
+    "ci95": [
+      0.009810971332627077,
+      0.030304932191962775
+    ],
+    "relative_lift": 0.2623103828639848,
+    "bootstrap_lift_ci95": [
+      0.12193025406733814,
+      0.4268387811968563
+    ],
+    "bootstrap_diff_ci95": [
+      0.00998233884238735,
+      0.030459702546647843
+    ],
+    "z": 3.83115871125831,
+    "p_value": 0.00012754119767396553,
+    "significant": true
+  },
+  "bayesian_conversion": {
+    "prob_b_beats_a": 0.99994,
+    "expected_loss_if_ship_b": 8.136833162936674e-08,
+    "expected_loss_if_keep_a": 0.020050119334956335,
+    "lift_mean": 0.2643468754547686,
+    "lift_ci95": [
+      0.12017446104817317,
+      0.42219577000515873
+    ]
+  },
+  "guardrail_support_contact": {
+    "rate_a": 0.02636173184357542,
+    "rate_b": 0.035960082587749485,
+    "absolute_diff": 0.009598350744174065,
+    "ci90": [
+      0.004282226931655272,
+      0.014914474556692857
+    ],
+    "margin": 0.01,
+    "passes": false
+  },
+  "secondary_first_booking_value_gbp": {
+    "n_a": 438,
+    "n_b": 561,
+    "mean_a": 66.1057305936073,
+    "mean_b": 63.05770053475935,
+    "diff": -3.0480300588479565,
+    "welch_ci95": [
+      -6.001639888910644,
+      -0.09442022878526979
+    ],
+    "welch_p_value": 0.04312707360623318,
+    "bootstrap_diff_ci95": [
+      -6.083057840695419,
+      -0.11175836935022872
+    ]
+  },
+  "extra_sign_ups_per_10k_visitors": {
+    "estimate": 200.57951762294925,
+    "ci95": [
+      98.10971332627076,
+      303.04932191962774
+    ]
+  },
+  "decision": "do not ship B yet"
+}
